@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daftar Buku"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1. Laskar Pelangi&#10;2. Bumi Manusia&#10;3. Filosofi Teras&#10;4. Atomic Habits&#10;5. Rich Dad Poor Dad"
+        android:textSize="18sp"
+        android:layout_marginTop="18dp" />
+
+</LinearLayout>
